@@ -3,7 +3,8 @@
 For safe startup behavior in studio environments, the Audient `iD4 MKII` and `iD14 MKII` audio interfaces do not retain their volume settings after power-off. As a result, a simple utility was created with direct control via parameters, whose primary purpose is to control monitor and headphone volumes, for example setting the volume level immediately after Windows startup.
 
 
-<img width="548" height="990" alt="idvolume" src="https://github.com/user-attachments/assets/1301f882-0f95-40b7-93af-06256f9dfe52" />
+<img width="588" height="1080" alt="idvolume" src="https://github.com/user-attachments/assets/80645480-6b61-44f8-b9b0-661336c80a39" />
+
 
 
 ​

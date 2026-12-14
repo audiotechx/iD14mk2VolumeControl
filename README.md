@@ -8,7 +8,7 @@ For safe startup behavior in studio environments, the Audient `iD4 MKII` and `iD
 
 
 ​
-Originally created for my own use to simplify volume control and prolong the life of the rotary encoder.
+Originally developed for my own use to simplify volume control and prolong the life of the rotary encoder.
 
 If you're experiencing issues with the rotary encoder, you can replace it yourself with an `EC11E 30/15 20mm` pushbutton encoder.
 
